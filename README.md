@@ -1,10 +1,11 @@
-# Calculadora subnetting - CIDR
+#### Calculadora subnetting - CIDR 💻
 
 
 Ejemplo de salida
 Al ingresar 192.168.10.5/24:
 
-´´´Plaintext
+
+```powershell
 --- Resultados CIDR ---
 IP ingresada       : 192.168.10.5
 Versión            : IPv4
@@ -17,4 +18,4 @@ Total direcciones  : 256
 Hosts utilizables  : 254
 Tipo de red        : Privada
 -----------------------
-´´´
+```
